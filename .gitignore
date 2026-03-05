@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.local
+
+# Runtime data
+data/
+
+# Audio files (should not be committed)
+*.wav
+*.mp3
+*.pcm
+
+# Database
+*.db
+*.db-journal
+
+# Test artifacts
+.test-data/
+
+# Coverage
+coverage/
+.nyc_output/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+{
+  "name": "call2docs",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/bot",
+    "packages/shared"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces",
+    "test": "npm run test --workspaces",
+    "bot:dev": "npm run dev -w apps/bot",
+    "bot:start": "npm run start -w apps/bot"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.0.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.56.1",
+    "vitest": "^4.0.18"
+  }
+}
